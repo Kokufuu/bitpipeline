@@ -1,0 +1,18 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[codz]
+
+# Virtual environment
+venv/
+.venv/
+
+# SQLite DB
+*.db
+
+# PyCharm project files
+.idea/
+
+# Unit test cache
+.pytest_cache/
+.coverage
+htmlcov
